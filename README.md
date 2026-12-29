@@ -1,5 +1,3 @@
-Live site: https://www.sailendravai.com.np/
-
 # The Wall — Floating Message Wall
 
 A small interactive message wall where visitors can leave colourful sticky notes that gently float around the screen. Visitors can manage the notes they created, while the site owner has additional moderation controls.
@@ -157,4 +155,4 @@ Before deployment:
 
 ## License
 
-No license file is currently included. All rights reserved unless the project owner specifies otherwise.
+A license has not yet been specified.
