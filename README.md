@@ -1,3 +1,5 @@
+Live site: https://www.sailendravai.com.np/
+
 # The Wall — Floating Message Wall
 
 A small interactive message wall where visitors can leave colourful sticky notes that gently float around the screen. Visitors can manage the notes they created, while the site owner has additional moderation controls.
@@ -152,13 +154,6 @@ Before deployment:
 3. Add `DATABASE_URL` to the deployment environment variables.
 4. Review and secure the owner authentication implementation.
 5. Deploy the application and verify that posting, refreshing, and owner controls work.
-
-## Security Notes
-
-- **Change the owner credentials before deploying.** The current implementation contains hard-coded owner credentials in `app/actions/owner.ts`. Replace this approach with securely managed environment variables or a proper authentication provider, and never commit real secrets to source control.
-- The owner cookie is configured with `httpOnly`, `secure`, and `sameSite: 'none'`. Test the authentication flow in the target hosting environment and use an appropriate CSRF protection strategy before exposing the app publicly.
-- Add rate limiting, spam protection, and input moderation if the wall will be open to the public.
-- Keep your `.env.local` file and database credentials out of Git.
 
 ## License
 
